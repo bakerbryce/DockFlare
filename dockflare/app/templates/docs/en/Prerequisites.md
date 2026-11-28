@@ -4,9 +4,21 @@ Before you begin, ensure you have the following:
 
 * **Docker & Docker Compose:** DockFlare is a Docker-based application, so you'll need both Docker and Docker Compose installed on your system.
 * **A Cloudflare Account:** You'll need a Cloudflare account to manage your domains and create API tokens.
-* **Your Cloudflare Account ID:** You can find your Account ID in the Cloudflare dashboard.
+* **Your Cloudflare Account ID:** Copy it from the dashboard using the steps below.
 * **The Zone ID:** Each domain in Cloudflare has a unique Zone ID that you will need.
 * **A Cloudflare API Token:** Follow the dashboard or API instructions below.
+
+## Find your Cloudflare account and zone IDs
+
+1. Open the [Cloudflare dashboard](https://dash.cloudflare.com/) and select the account DockFlare will use.
+2. Select **Search**, or press **Cmd+K** (macOS) / **Ctrl+K** (Windows/Linux) from any page.
+3. Search for `Copy account ID` and select that result to copy the ID. Use this value for DockFlare's Account ID and `CF_ACCOUNT_ID` in the API example below.
+
+Alternatively, open **Workers & Pages**, locate **Account Details**, and use the copy button next to **Account ID**.
+
+For a zone ID, select the domain, open its **Overview** page, and find the **API** section near the bottom. Copy **Zone ID** for DockFlare and `CF_ZONE_ID`; this section also has an **Account ID** copy button. Each domain has its own zone ID.
+
+See [Cloudflare's current account and zone ID instructions](https://developers.cloudflare.com/fundamentals/account/find-account-and-zone-ids/).
 
 ## Create a Cloudflare API Token
 
